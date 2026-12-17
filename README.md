@@ -1,0 +1,2 @@
+# xmpp-bot
+requirements.txt
