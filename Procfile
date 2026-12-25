@@ -1,1 +1,1 @@
-python storm.py
+worker: python storm.py
